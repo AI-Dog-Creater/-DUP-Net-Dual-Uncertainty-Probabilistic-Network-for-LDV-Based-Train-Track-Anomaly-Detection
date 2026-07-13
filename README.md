@@ -1,6 +1,8 @@
 # DUP-Net: Dual-Uncertainty Probabilistic Network for LDV-Based Train Track Anomaly Detection
 
 This repository contains the experimental code for **DUP-Net**, an end-to-end train track anomaly detection framework using vehicle-mounted laser Doppler vibrometer (LDV) signals. The method converts vibration responses into acceleration-based time-frequency features and detects abnormal track conditions through dual-uncertainty probabilistic modeling, weakly supervised latent discrimination, prototype calibration, and multi-channel anomaly score fusion.
+<img width="1363" height="631" alt="image" src="https://github.com/user-attachments/assets/e81d3f59-93d0-453a-a767-608b9fca063a" />
+
 
 The main implementation is provided in [`main.ipynb`](main.ipynb). Experimental figures, summary tables, and serialized metric files are saved under [`results/`](results/).
 
